@@ -1,3 +1,3 @@
 - [01_Introduction (Express.js)](https://github.com/choihayeong/nodejs-vlog-app/wiki/01_Introduction-(-Express.js-))
-- 02_Setting Router
+- [02_Setting Router](https://github.com/choihayeong/nodejs-vlog-app/wiki/02_Router)
 - 03_Javascript Template Engine (Pug / Ejs)
