@@ -9,3 +9,5 @@
   * [Ejs](https://github.com/choihayeong/nodejs-vlog-app/wiki/03‐2_Javascript-Template-Engine-(Ejs))
 
 - 04_Database
+
+  * [mongoose Model API](https://mongoosejs.com/docs/api/model.html)
